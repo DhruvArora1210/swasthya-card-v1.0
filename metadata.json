@@ -1,0 +1,10 @@
+{
+  "name": "Swasthya-Card",
+  "description": "Digital Health Lifeline with Emergency QR Break-Glass, AI Medical Report Summaries, Scheme Eligibility, and Health Alerts.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
